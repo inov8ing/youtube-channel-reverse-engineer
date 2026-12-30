@@ -1,6 +1,7 @@
 ---
 name: youtube-channel-reverse-engineer
-description: Research and reverse-engineer a public YouTube channel into an evidence-led channel blueprint: positioning, topic strategy, public performance patterns, video structure, visuals, thumbnails, titles, SEO, production workflow, launch ideas, and a 30/60/90-day testing plan. Use when a user provides a YouTube channel or video URL and asks how it works, why its videos get views, how to build a similar channel, or how to model its strategy.
+description: >-
+  Research and reverse-engineer a public YouTube channel into an evidence-led channel blueprint: positioning, topic strategy, public performance patterns, video structure, visuals, thumbnails, titles, SEO, production workflow, launch ideas, and a 30/60/90-day testing plan. Use when a user provides a YouTube channel or video URL and asks how it works, why its videos get views, how to build a similar channel, or how to model its strategy.
 ---
 
 # YouTube Channel Reverse Engineer
